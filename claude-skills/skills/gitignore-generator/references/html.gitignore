@@ -1,0 +1,18 @@
+# HTML / CSS / Static Website
+
+# Build output
+dist/
+build/
+_site/
+
+# CSS preprocessors
+.sass-cache/
+*.css.map
+
+# Package managers (if used)
+node_modules/
+bower_components/
+
+# Bundlers
+.parcel-cache/
+.cache/

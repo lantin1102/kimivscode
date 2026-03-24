@@ -1,0 +1,14 @@
+{
+  "name": "Personal Skills Marketplace",
+  "description": "个人技能仓库，包含常用的 Claude Code skills",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "gitignore-generator",
+      "description": "智能生成 .gitignore 文件，支持 Python、Node.js、Java、Go、Rust、HTML/CSS 等多种项目类型",
+      "version": "1.0.0",
+      "category": "development",
+      "source": "./skills/gitignore-generator"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# HTML / CSS / Static Website
+
+# Build output
+dist/
+build/
+_site/
+
+# CSS preprocessors
+.sass-cache/
+*.css.map
+
+# Package managers (if used)
+node_modules/
+bower_components/
+
+# Bundlers
+.parcel-cache/
+.cache/
+
+# Universal
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.cache
+
+# Env files
+.env
+.env.local

@@ -1,0 +1,8 @@
+{
+    "kimi.editorContext": "onFileChange",
+    "terminal.integrated.defaultProfile.windows": null,
+    "terminal.integrated.env.windows": {
+        // DEMO
+        // "TEST_LATIN_API_KEY": "ak12341"
+    }
+}

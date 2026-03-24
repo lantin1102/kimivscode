@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>创新科技 - 企业官网</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: #fff;
+            color: #333;
+            width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* 导航 */
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            color: #fff;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 40px;
+            font-size: 16px;
+            transition: opacity 0.3s;
+        }
+        
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        
+        /* 横幅 */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 100px 50px;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+        
+        .btn-primary {
+            background: #fff;
+            color: #667eea;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+        }
+        
+        /* 服务 */
+        .services {
+            padding: 80px 50px;
+            background: #f8f9fa;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            color: #1e3c72;
+            margin-bottom: 50px;
+        }
+        
+        .service-grid {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .service-card {
+            flex: 1;
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 32px;
+        }
+        
+        .service-card h3 {
+            font-size: 22px;
+            color: #1e3c72;
+            margin-bottom: 15px;
+        }
+        
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* 页脚 */
+        .footer {
+            background: #1e3c72;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">创新科技</div>
+        <div class="nav-links">
+            <a href="#">首页</a>
+            <a href="#">关于我们</a>
+            <a href="#">产品服务</a>
+            <a href="#">联系我们</a>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <h1>引领数字化转型</h1>
+        <p>为企业提供全方位的技术解决方案，助力业务腾飞</p>
+        <button class="btn-primary">了解更多</button>
+    </section>
+    
+    <section class="services">
+        <h2 class="section-title">我们的服务</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-icon">☁</div>
+                <h3>云计算服务</h3>
+                <p>企业级云架构设计与部署，安全稳定的云端解决方案</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔒</div>
+                <h3>网络安全</h3>
+                <p>全方位安全防护体系，守护企业核心数据资产</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>数据分析</h3>
+                <p>大数据智能分析平台，洞察商业价值</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p>&copy; 2024 创新科技有限公司 | 商务合作：contact@company.com</p>
+    </footer>
+</body>
+</html>
